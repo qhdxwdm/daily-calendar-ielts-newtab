@@ -1,0 +1,6 @@
+{
+  "name": "2027 Daily Calendar & IELTS",
+  "description": "2027年每日单日日历新标签页：365天高清壁纸、每日励志语录与雅思核心词汇，支持一键导出原生 Chrome MV3 扩展包。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
