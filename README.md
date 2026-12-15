@@ -2,6 +2,14 @@
 
 一款极简、注重视觉与沉浸感的每日单日日历新标签页（New Tab）应用与 **Chrome Manifest V3 扩展生成器**。集成了实时时钟、365 张全年不重样的高清自然风景摄影、双语励志语录与雅思（IELTS Band 7–9）核心词汇学习，支持一键导出零构建原生 Chrome 扩展包。
 
+## 界面预览
+
+![Daily Calendar & IELTS 主界面预览](./docs/preview-main.png)
+
+| 纯净赏图模式（按 `H` 键隐藏日历卡片） | 全年日历与 365 词检索（支持 2026–2028 年） |
+| :---: | :---: |
+| ![纯净赏图模式](./docs/preview-clean.png) | ![全年日历与词库检索](./docs/preview-calendar.png) |
+
 ---
 
 ## 核心特性
